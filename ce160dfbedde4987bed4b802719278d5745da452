@@ -1,0 +1,23 @@
+.gitignore
+  bd427235dbb8da21 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8",
+  "base_commit_sha": "ce160dfbedde4987bed4b802719278d5745da452",
+  "prompts": {
+    "bd427235dbb8da21": {
+      "agent_id": {
+        "tool": "DeputyDev",
+        "id": "424357",
+        "model": "CLAUDE_4_POINT_6_SONNET"
+      },
+      "human_author": "Shyam Gupta",
+      "messages": [],
+      "total_additions": 32,
+      "total_deletions": 0,
+      "accepted_lines": 32,
+      "overriden_lines": 0
+    }
+  }
+}
